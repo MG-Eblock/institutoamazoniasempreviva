@@ -1,0 +1,250 @@
+@media(max-width: 1036px) {
+  .projetos-disponiveis {
+    width: 700px;
+  }
+
+  .page-title h1 {
+    font-size: 30px;
+  }
+
+  .page-text p {
+    font-size: 20px;
+  }
+
+  .slider {
+    gap: 5px;
+    padding: 0;
+    gap: 5px;
+  }
+
+  .acoes img {
+    width: 400px;
+    height: 400px;
+
+  }
+
+  .descricao p {
+    font-size: 20px;
+  }
+
+  .acoes {
+    height: 650px;
+    width: 550px;
+  }
+
+  .whats img{
+    width: 50px;
+    height: 50px;
+  }
+  .instagram img{
+    width: 50px;
+    height: 50px;
+  }
+  .facebook img{
+    width: 50px;
+    height: 50px;
+  }
+  .gmail img{
+    width: 50px;
+    height: 50px;
+  }
+
+  .redes_sociais {
+    gap: 50px;
+  }
+  .whats p {
+    font-size: 13px;
+  }
+  .gmail p {
+    font-size: 13px;
+  }
+  .instagram p {
+    font-size: 13px;
+  }
+  .facebook p {
+    font-size: 13px;
+  }
+
+
+
+}
+
+
+
+@media(max-width: 768px) {
+
+  body {
+  min-height: 100dvh; /* vh = viewport height */
+  margin: 0;
+  }
+
+
+  .logo img {
+    height: 150px;
+  }
+
+  .titulo h1 {
+    font-size: 45px;
+  }
+
+  nav ul {
+    gap: 40px;
+  }
+
+  nav a {
+    font-size: 15px;
+  }
+
+  .slider {
+    height: 800px;
+  }
+
+  .projetos-disponiveis {
+    display: none;
+  }
+
+  .slider {
+    position: relative;
+  }
+
+  .btn-seta {
+
+    position: absolute;
+    bottom: 4%;
+
+  }
+
+  .redes_sociais {
+    background-color: white;
+  
+  
+  }
+
+  .facebook {
+    padding: 5vi;
+  }
+
+  .gmail {
+    padding: 5vi
+  }
+
+  .instagram {
+    padding: 5vi;
+  }
+
+  .whats {
+    padding: 5vi;
+  }
+
+
+  .redes_sociais p{
+    display: none;
+  }
+
+ 
+  #btn-avancar {
+    right: 30%;
+  }
+
+  #btn-voltar {
+    left: 30%;
+  }
+  .acoes img:hover {
+     transform: scale(1.0);
+ }
+}
+
+@media(max-width: 590px) {
+
+  .titulo {
+    padding-top: 1px;
+  }
+
+  .titulo h1{
+    font-size: 40px;
+    padding-top: 5px;
+   
+  }
+
+  .resumo h3 {
+    font-size: 20px;
+    padding-bottom: 15px;
+  }
+
+  .resumo p {
+    font-size: 20px;
+    padding-top: 0;
+  }
+  .texto_project {
+    padding-top: 5px;
+  }
+
+  .slider {
+    height: 700px;
+  }
+
+  .projetos-disponiveis {
+    display: none;
+  }
+
+  nav ul {
+    gap: 20px;
+
+  }
+
+
+  .descricao p {
+    font-size: 15px;
+  }
+
+  .acoes {
+    height: 600px;
+  }
+
+  .redes_sociais {
+    gap: 10px;
+  }
+
+  .resumo p {
+    margin-bottom: 50px;
+  }
+
+ 
+
+
+}
+
+@media(max-width: 480px) {
+  .projetos-disponiveis {
+    display: none;
+
+  }
+
+  nav ul {
+    gap: 10px;
+  }
+  .acao img {
+    width: 350px;
+  }
+
+  
+
+  .whats img{
+    width: 40px;
+    height: 40px;
+  }
+  .instagram img{
+    width: 40px;
+    height: 40px;
+  }
+  .facebook img{
+    width: 40px;
+    height: 40px;
+  }
+  .gmail img{
+    width: 40px;
+    height: 40px;
+  }
+
+
+}
